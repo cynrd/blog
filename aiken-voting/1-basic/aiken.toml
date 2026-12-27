@@ -1,0 +1,13 @@
+name = "cynrd/basic"
+version = "0.0.0"
+compiler = "v1.1.24"
+plutus = "v3"
+license = "MIT"
+description = "Tea or coffee election, part 1: one condition"
+
+[[dependencies]]
+name = "aiken-lang/stdlib"
+version = "v4.0.0"
+source = "github"
+
+[config]
